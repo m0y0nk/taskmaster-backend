@@ -127,7 +127,7 @@ taskmaster-backend/
 
 ### 1️⃣ Clone & Configure
 ```bash
-git clone https://github.com/your-username/taskmaster-backend.git
+git clone https://github.com/m0y0nk/taskmaster-backend.git
 cd taskmaster-backend
 # Optional: Update .env or application.yaml with your credentials
 ```
